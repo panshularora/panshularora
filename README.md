@@ -1,21 +1,24 @@
 ## About
 
-B.Tech Cybersecurity at SRM IST Kattankulathur (CGPA 9.05). I work on Python backends, RAG, and small agent pipelines.
+B.Tech Cybersecurity at SRM IST Kattankulathur. Python backends, a bit of Go, LLM agent pipelines.
 
 Interned at Mphasis on agent-style workflows for a BlackRock engagement.
 
-Looking for a winter 2026 or summer 2027 intern seat — Chennai, remote, or on-site in India.
+## Open source
+
+I try to send small, tested patches, not drive-by dumps.
+
+- [Agenta #5921](https://github.com/Agenta-AI/agenta/pull/5921) (merged) — SDK tests that passed without checking what they claimed to check.
+- [acf-sdk](https://github.com/c2siorg/acf-sdk) (C2SI) — Windows test gap; leetspeak `1` was mapping to `l` so `1gnore` never hit the jailbreak pattern ([#83](https://github.com/c2siorg/acf-sdk/pull/83)).
 
 ## Projects
 
 **[MindTheProduct](https://github.com/panshularora/MindTheProduct)**  
 Next.js app I shipped and deployed. [Live](https://mind-the-product.vercel.app).
 
-**[NEUROREAD](https://github.com/panshularora/NEUROREAD)** and **[ContextMind](https://github.com/panshularora/contextmind)** are older RAG / assistant experiments. They are not in a runnable state right now — I am cleaning them up before I treat them as portfolio pieces.
-
 ## Stack
 
-Python, FastAPI, LangChain, PyTorch, Docker, TypeScript, Next.js.
+Python, Go, FastAPI, LangChain, Docker, TypeScript, Next.js.
 
 ## Contact
 
