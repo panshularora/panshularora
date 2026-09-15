@@ -9,10 +9,6 @@ Interned at Mphasis on agent-style workflows for a BlackRock engagement.
 - [Agenta #5921](https://github.com/Agenta-AI/agenta/pull/5921) (merged) — SDK tests that passed without checking what they claimed.
 - [acf-sdk](https://github.com/c2siorg/acf-sdk) — Windows test gap; leet `1` mapped to `l` so `1gnore` missed the jailbreak pattern ([#83](https://github.com/c2siorg/acf-sdk/pull/83)).
 
-## Projects
-
-**[MindTheProduct](https://github.com/panshularora/MindTheProduct)**  
-Next.js app I shipped. [Live](https://mind-the-product.vercel.app).
 
 ## Stack
 
