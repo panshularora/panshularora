@@ -3,7 +3,7 @@
 B.Tech Cybersecurity at SRM IST Kattankulathur (2024–2028). I build Python/FastAPI backends and LLM applications, with some TypeScript/React on the front end.
 
 Interned at Mphasis (May–Jul 2026) on agent-style LLM workflows for a BlackRock engagement.
-
+Interned at Samsung Prism(Iot based project)
 ## Projects
 
 - [DeepTrace](https://github.com/panshularora/chandigarh): FastAPI + React forensic console for suspected AI-generated media. Hash-chained chain of custody, HMAC-signed PDF reports, Docker image built in GitHub Actions. The detectors are heuristics, not trained models.
