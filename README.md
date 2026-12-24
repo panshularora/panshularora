@@ -18,7 +18,7 @@ Interned at Samsung PRISM on an IoT project.
 ## Open source
 
 - [Agenta #5921](https://github.com/Agenta-AI/agenta/pull/5921) (merged): SDK tests that passed without checking what they claimed.
-- [OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pulls?q=is%3Apr+author%3Apanshularora+is%3Amerged) (10 merged): input validation, chain-anchor checks and CPU-only tests for verifiable LLM training.
+- [OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pulls?q=is%3Apr+author%3Apanshularora+is%3Amerged) (11 merged): input validation, chain-anchor checks and CPU-only tests for verifiable LLM training.
 - [acf-sdk #83](https://github.com/c2siorg/acf-sdk/pull/83) (open): leetspeak `1` was mapped to `l`, so `1gnore` slipped past the jailbreak pattern.
 
 ## Stack
